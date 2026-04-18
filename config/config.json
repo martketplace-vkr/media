@@ -1,0 +1,37 @@
+{
+  "Grpc": {
+    "Host": "0.0.0.0:5000",
+    "StartTimeout": 10,
+    "StopTimeout": 10,
+    "MaxConnectionAge": 100,
+    "MaxConnectionIdle": 100,
+    "MaxRecvMsgSize": 10485760,
+    "MaxSendMsgSize": 10485760,
+    "RequestTimeout": 100,
+    "ServiceName": "media",
+    "Time": 100,
+    "Timeout": 5000
+  },
+  "Postgres": {
+    "Host": "localhost",
+    "Port": "5432",
+    "User": "postgres",
+    "Password": "postgres",
+    "DBName": "media",
+    "SSLMode": "disable",
+    "Settings": {
+      "MaxOpenConns": 10,
+      "ConnMaxLifetime": 600000000000,
+      "MaxIdleConns": 5,
+      "ConnMaxIdleTime": 300000000000
+    }
+  },
+  "S3": {
+    "Bucket": "marketplace-media",
+    "Key": "change-me",
+    "Secret": "change-me",
+    "Region": "ru-central1",
+    "Endpoint": "https://storage.yandexcloud.net",
+    "PublicBaseURL": "https://storage.yandexcloud.net/marketplace-media"
+  }
+}

@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package martketplace.vkr.media.v1;
+
+option go_package = "github.com/martketplace-vkr/media/pkg/api/grpc/v1/media;media";
+
+service MediaService {
+  rpc Upload(UploadRequest) returns (UploadResponse);
+}
+
+message UploadRequest {
+  string filename = 1;
+  string content_type = 2;
+  bytes content = 3;
+  string directory = 4;
+}
+
+message UploadResponse {
+  string file_url = 1;
+  string key = 2;
+  string filename = 3;
+  string content_type = 4;
+  int64 size = 5;
+}
