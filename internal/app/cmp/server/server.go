@@ -88,7 +88,7 @@ func (c *Server) GetShutdownDelay() time.Duration {
 }
 
 func (c *Server) GetStartTimeout() time.Duration {
-	return 5 * time.Second
+	return 50 * time.Second
 }
 
 func (c *Server) GetStopTimeout() time.Duration {
